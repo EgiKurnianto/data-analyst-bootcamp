@@ -7,7 +7,7 @@ Program belajar mandiri 52 minggu untuk membangun kompetensi dan portofolio Data
 **Week 01 — Foundation: Completed / LULUS — 93/100**  
 **Week 02 — Tools, SQL & Business Analysis: Completed / LULUS — 98,1/100**  
 **Week 02 Day 01–07: Completed**  
-**Week 03 — Fundamental Analytical Thinking: In Progress**  
+**Week 03 — Fundamental Analytical Thinking: Completed / PASS — 90,5/100**  
 **Week 03 Day 01: PASS — 88/100 (latihan mentor sementara)**  
 **Week 03 Day 02: PASS — 92/100 (latihan mentor sementara)**  
 **Week 03 Day 03: PASS — 91/100 (latihan mentor sementara)**  
