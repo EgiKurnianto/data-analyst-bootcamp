@@ -104,13 +104,14 @@ Prioritas investigasi: **Traffic Source/Quality → Product Detail Page/UX → A
 
 ## Week 03 — Fundamental Analytical Thinking
 
-**Status: 🟡 In Progress**  
+**Status: 🟢 Completed — PASS**  
 **Day 01:** PASS — 88/100 (latihan mentor sementara; halaman materi Notion awal ditemukan kosong).  
 **Day 02:** PASS — 92/100 (latihan mentor sementara; halaman materi Notion awal ditemukan kosong).  
 **Day 03:** PASS — 91/100 (latihan mentor sementara; halaman materi Notion awal ditemukan kosong).  
 **Day 04:** PASS — 91/100 (materi dan dataset sintetis mentor sementara; halaman materi Notion awal ditemukan kosong).  
 **Day 05:** PASS — 91/100 (materi dan dataset sintetis mentor sementara; halaman materi Notion awal ditemukan kosong).  
-**Day 06:** PASS — 91/100 (mini project fundamental; dataset sintetis mentor sementara).
+**Day 06:** PASS — 91/100 (mini project fundamental; dataset sintetis mentor sementara).  
+**Day 07:** PASS — 90,5/100 (ujian fundamental gabungan; dataset sintetis mentor sementara).
 
 | Day | Materi | Score / Evidence | Status |
 |---:|---|---|---|
@@ -120,7 +121,7 @@ Prioritas investigasi: **Traffic Source/Quality → Product Detail Page/UX → A
 | 04 | Studi Kasus Bisnis Kompleks (Multi-Metric) | 91/100 — PASS ([review](./week-03/day-04-multi-metric-business-case.md)) | ✅ Completed |
 | 05 | Business Questions → Rencana Analisis | 91/100 — PASS ([review](./week-03/day-05-business-questions-analysis-plan.md)) | ✅ Completed |
 | 06 | Mini Project Fundamental (End-to-End Sederhana) | 91/100 — PASS ([review](./week-03/day-06-mini-project-fundamentals.md)) | ✅ Completed |
-| 07 | Ujian Fundamental Gabungan | Gate ke Excel; target ≥80% | ⚪ Not Started |
+| 07 | Ujian Fundamental Gabungan | 90,5/100 — PASS ([review](./week-03/day-07-fundamental-assessment.md)) | 🏆 Completed |
 
 **Catatan Day 01:** conversion rate 20% → 13,33%, AOV Rp100.000 → Rp90.000, dan revenue turun 28% pada dataset sintetis latihan. Hipotesis unqualified traffic belum terbukti; tidak ada klaim sebab-akibat tanpa data tambahan.
 
@@ -133,9 +134,9 @@ Prioritas investigasi: **Traffic Source/Quality → Product Detail Page/UX → A
 |---:|---|
 | 01 | 🟢 Completed — 93/100 |
 | 02 | 🟢 Completed — 98,1/100 |
-| 03 | 🟡 In Progress — Day 01 PASS; Day 02 PASS; Day 03 PASS; Day 04 PASS; Day 05 PASS |
+| 03 | 🟢 Completed — PASS 90,5/100; Days 01–07 completed |
 | 04–52 | ⚪ Not Started |
 
 ## Next Step
 
-**Week 03 Day 07 — Ujian Fundamental Gabungan.** Day 6 PASS 91/100. Review: [Day 6 Mini Project Fundamental](./week-03/day-06-mini-project-fundamentals.md). Materi dan dataset sintetis sementara mentor karena halaman materi awal Notion kosong. T013 diskon 1.20, T012 kuantitas -2, dan T011 kandidat duplikat tetap memiliki catatan validasi.
+**Week 04 Day 01 — Excel Fundamentals & Data Analyst Workflow.** Week 3 lulus dengan nilai akhir 90,5/100. Review: [Week 3 Day 7 — Ujian Fundamental Gabungan](./week-03/day-07-fundamental-assessment.md). Dataset latihan Day 7 sintetis; S008 tetap berlabel analitis `Unassigned`, satu S009 dipertahankan pada basis kerja, dan S010/S011 dikecualikan pending verification.
